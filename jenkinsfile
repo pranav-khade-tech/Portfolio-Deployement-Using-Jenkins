@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     environment {
-        SSH_CRED = 'node-app-key'               // Jenkins credential ID
-        SERVER_IP = '54.197.37.166'          // Your Deploy EC2 IP
+        SSH_CRED = 'Node-App-Key'               // Jenkins credential ID
+        SERVER_IP = '3.80.90.22'          // Your Deploy on Targeded Server
         REMOTE_USER = 'ubuntu'
         WEB_DIR = '/var/www/html/'
     }
@@ -11,7 +11,7 @@ pipeline {
     stages {
         stage('Clone Repo') {
             steps {
-                git url: 'https://github.com/pranav-khade-tech/Portfolio.git', branch: 'main'
+                git url: 'https://github.com/pranav-khade-tech/Portfolio-Deployement-Using-Jenkins.git', branch: 'main'
             }
         }
 
